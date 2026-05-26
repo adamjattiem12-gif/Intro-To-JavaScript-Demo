@@ -7,6 +7,7 @@ button.addEventListener("click", function () {
 // 2: Wait on the prompt to be triggered using click
 // 3: When the prompt is triggered, a name will be asked
   const name = prompt("What is your name?");
+  const name = prompt("How are you doing today?");
 
 // 4: The heading will change to the text content
 heading.textContent = `Hi ${name}`;
